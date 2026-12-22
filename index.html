@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Игры Daemon-Hub</title>
+  <meta name="description" content="Каталог мобильных игр Daemon-Hub для Android: описания, ссылки на площадки и документы." />
+  <link rel="icon" type="image/png" href="./assets/favicon.png" />
+  <link rel="stylesheet" href="./assets/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage.getItem('dh_catalog_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_err) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <script src="./assets/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand-link" href="./">Daemon-Hub</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Включить темную тему">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <span class="theme-toggle-label">Темная</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="site-shell">
+      <section class="catalog-intro">
+        <h1>Игры Daemon-Hub</h1>
+        <p>Мобильные игры для Android: описания, ссылки на площадки и политика конфиденциальности.</p>
+      </section>
+
+      <section class="games-grid" aria-label="Список игр">
+        <article class="game-card">
+          <a class="game-card-link" href="./arrow-puzzle-3d/">
+            <div class="game-card-head">
+              <img
+                class="game-card-icon"
+                src="./arrow-puzzle-3d/icon.png"
+                alt="Иконка игры Arrow Puzzle 3D"
+                width="88"
+                height="88"
+                fetchpriority="high"
+              />
+              <div class="game-card-titles">
+                <h2 class="game-card-title">Arrow Puzzle 3D</h2>
+                <p class="game-card-meta">3D-головоломка · Android · 0+</p>
+              </div>
+            </div>
+            <p class="game-card-summary">
+              Объемные фигуры из переплетенных стрелок: вращайте поле, находите свободные пути и открывайте скины в девяти локациях.
+            </p>
+            <span class="game-card-action">Открыть страницу игры</span>
+          </a>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell footer-inner">
+      <span>Daemon-Hub</span>
+      <a href="mailto:islamkertov@gmail.com">islamkertov@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>

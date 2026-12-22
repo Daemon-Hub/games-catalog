@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Arrow Puzzle 3D | Daemon-Hub</title>
+  <meta name="description" content="Arrow Puzzle 3D: трехмерная головоломка со стрелками для Android. Описание, параметры и политика конфиденциальности." />
+  <link rel="icon" type="image/png" href="../assets/favicon.png" />
+  <link rel="stylesheet" href="../assets/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = window.localStorage.getItem('dh_catalog_theme');
+        var theme = saved === 'dark' || saved === 'light'
+          ? saved
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (_err) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+  <script src="../assets/theme.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-shell header-inner">
+      <a class="brand-link" href="../">Daemon-Hub</a>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-pressed="false" aria-label="Включить темную тему">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+        </svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4" />
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+        </svg>
+        <span class="theme-toggle-label">Темная</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="site-main">
+    <div class="site-shell">
+      <nav class="breadcrumb" aria-label="Навигация">
+        <a href="../">Все игры</a>
+        <span class="breadcrumb-sep" aria-hidden="true">/</span>
+        <span aria-current="page">Arrow Puzzle 3D</span>
+      </nav>
+
+      <div class="game-detail">
+        <article class="game-hero">
+          <div class="game-hero-top">
+            <img
+              class="game-hero-icon"
+              src="./icon.png"
+              alt="Иконка игры Arrow Puzzle 3D"
+              width="120"
+              height="120"
+              fetchpriority="high"
+            />
+            <div class="game-hero-heading">
+              <h1>Arrow Puzzle 3D</h1>
+              <p class="game-hero-meta">3D-головоломка · Android · 0+</p>
+            </div>
+          </div>
+
+          <p class="game-description">
+            Разбирайте объемные фигуры из 3D-стрелок: вращайте сцену, находите свободные траектории и убирайте стрелки без столкновений. За прохождение уровней и ежедневный вызов начисляются рубиновые сердца для коллекции скинов и фонов локаций.
+          </p>
+
+          <h2 class="specs-heading">Параметры игры</h2>
+          <ul class="game-specs">
+            <li>
+              <span class="spec-label">Кампания</span>
+              <span class="spec-value">200 уровней, 9 локаций</span>
+            </li>
+            <li>
+              <span class="spec-label">Коллекция</span>
+              <span class="spec-value">25 скинов стрелок</span>
+            </li>
+            <li>
+              <span class="spec-label">Режимы</span>
+              <span class="spec-value">Ежедневный вызов и бонусная игра</span>
+            </li>
+            <li>
+              <span class="spec-label">Работа без сети</span>
+              <span class="spec-value">Офлайн-режим, прогресс на устройстве</span>
+            </li>
+            <li>
+              <span class="spec-label">Возрастная категория</span>
+              <span class="spec-value">0+</span>
+            </li>
+            <li>
+              <span class="spec-label">Пакет Android</span>
+              <span class="spec-value spec-code">com.daemonhub.arrowpuzzle3d</span>
+            </li>
+          </ul>
+        </article>
+
+        <aside class="links-panel" aria-labelledby="links-title">
+          <h2 id="links-title">Ссылки и документы</h2>
+          <div class="links-list">
+            <a class="link-item link-item--primary" href="./privacy-policy.html">
+              Политика конфиденциальности
+            </a>
+
+            <!-- TODO: replace with real RuStore link once published:
+            <a class="link-item link-item--primary" href="https://www.rustore.ru/catalog/app/com.daemonhub.arrowpuzzle3d" rel="noopener noreferrer">
+              Скачать в RuStore
+            </a>
+            -->
+            <div class="store-slot" aria-disabled="true">
+              <strong>RuStore (скоро)</strong>
+              <span>Ссылка появится после публикации</span>
+            </div>
+
+            <a class="link-item" href="mailto:islamkertov@gmail.com">
+              Связаться с разработчиком
+            </a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-shell footer-inner">
+      <span>Daemon-Hub</span>
+      <a href="mailto:islamkertov@gmail.com">islamkertov@gmail.com</a>
+    </div>
+  </footer>
+</body>
+</html>
